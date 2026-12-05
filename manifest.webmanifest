@@ -1,0 +1,19 @@
+{
+  "name": "AHDI Pro · Gruppi funzionali",
+  "short_name": "AHDI Pro",
+  "description": "Le malattie immuno-mediate per gruppo funzionale: clinica, diagnostica, terapia e monitoraggio secondo l'ipotesi AHDI.",
+  "lang": "it",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a1238",
+  "theme_color": "#0a1238",
+  "categories": ["medical", "education", "books"],
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

@@ -41,6 +41,24 @@ escl: {
  3: "Anche questa malattia rientra nell'AHDI. La struttura che il sistema immunitario riconosce non è stata ancora identificata, e per questo non c'è ancora una fonte da togliere. Il circuito dell'amplificazione immunitaria autoalimentata (AIA) è presente come in tutte le malattie immuno-mediate, e su quello si interviene. Il giorno in cui l'antigene sarà identificato, la malattia passerà al gruppo della sua fonte, con una terapia più diretta.",
  4: "Episclerite e sclerite rientrano nell'AHDI come manifestazioni di un'altra malattia immuno-mediata. Quando la malattia di fondo viene trovata, la terapia segue il gruppo di quella malattia; finché non viene trovata, si interviene sul circuito dell'amplificazione immunitaria autoalimentata (AIA)."
 },
+opere: {
+ libri: [
+  ["I","Oltre il paradigma autoimmune","L'ipotesi AHDI","Oltre il paradigma autoimmune Trovato","it","cover-1.jpg"],
+  ["II","L'antigene nascosto","Aterosclerosi, steatoepatite, BPCO, artrosi e l'ipotesi AHDI","L'antigene nascosto Trovato","it","cover-2.jpg"],
+  ["III","Perché invecchiamo?","Quando smettiamo di eliminare ciò che si è danneggiato · L'ipotesi AHDI","Perché invecchiamo Trovato AHDI","it","cover-3.jpg"],
+  ["IV","Prima che cominci","L'ipotesi AHDI e una proposta terapeutica per l'Artrite Reumatoide","Prima che cominci Trovato AHDI","it","cover-4.jpg"],
+  ["V","Nessun errore di riconoscimento","Quarantanove malattie immuno-mediate dimostrano l'ipotesi AHDI","Nessun errore di riconoscimento Trovato","it","cover-5.jpg"],
+  ["5","No Recognition Error","Studies in Immunopathology · The AHDI Hypothesis · edizione inglese del quinto volume","No Recognition Error Trovato","en","cover-5en.jpg"]
+ ],
+ preprint: [
+  ["1","Antigenic homeostasis disruption as the primary event in immune-mediated disease","10.5281/zenodo.23086796"],
+  ["2","An admission framework for antigen-driven chronic disease","10.5281/zenodo.23207703"],
+  ["3","Maps and Clocks in the Ageing Artery, Skin and Brain","10.5281/zenodo.23298999"],
+  ["4","Upstream of the immune response: beta-hydroxybutyrate in preclinical rheumatoid arthritis","10.5281/zenodo.23482563"],
+  ["5","No Recognition Error: A Matrix of Forty-Nine Immune-Mediated Diseases","10.5281/zenodo.23822867"],
+  ["6","When Immune-Mediated Disease Can Resolve: Stratification by Antigen Source and an Umbrella Protocol with Subtraction as a Diagnostic Endpoint","10.5281/zenodo.24426540"]
+ ]
+},
 dieta: {
  1: {t:"Dieta senza glutine", r:[["Carboidrati",55],["Proteine",20],["Lipidi",25]], x:"Nel primo gruppo la dieta toglie l'antigene, quando l'antigene è un alimento. Si toglie per intero: una sottrazione parziale non è una sottrazione a metà, è una sottrazione non eseguita. La dieta si consegna con la giornata tipo e le grammature, non con un elenco di cibi permessi e proibiti."},
  2: {t:"Dieta senza glutine e senza caseina", r:[["Carboidrati",55],["Proteine",20],["Lipidi",25]], x:"Nel secondo gruppo l'antigene appartiene all'agente infettivo, e a toglierlo è la terapia dell'infezione. La dieta ha due compiti: non aggravare la situazione infettiva, e prevenire gli eventi molecolari che, finita l'infezione, ostacolerebbero il ritorno all'omeostasi."},

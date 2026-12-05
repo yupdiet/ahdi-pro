@@ -27,7 +27,7 @@ const toH=r=>r.replace(/^\//,'').replace(/\//g,'-');
 const fromH=h=>'/'+h.replace(/^#/,'').replace(/-/g,'/');
 function go(h){ const t=toH(h); if(location.hash.slice(1)===t) render(h); else location.hash=t; }
 window.addEventListener('hashchange',()=>render(fromH(location.hash)));
-function depth(r){ if(r==='/'||r==='') return 0; if(/^\/(g|az|info|pick|ahdi)/.test(r)) return 1; const m=r.match(/^\/m\/[^/]+(\/(\w+))?/); if(!m) return 1; return m[2]?3+SECS.findIndex(s=>s.k===m[2]):2; }
+function depth(r){ if(r==='/'||r==='') return 0; if(/^\/(g|az|info|pick|ahdi|opere)/.test(r)) return 1; const m=r.match(/^\/m\/[^/]+(\/(\w+))?/); if(!m) return 1; return m[2]?3+SECS.findIndex(s=>s.k===m[2]):2; }
 const SCROLL={}; let STACK=[];
 function screen(html,dir){
   const app=$('#app'); const old=app.firstElementChild; if(old&&old.dataset.r) SCROLL[old.dataset.r]=old.scrollTop;
@@ -90,6 +90,7 @@ function home(dir){
     <div class="groups">${gt}</div>
     <button class="lk" data-h="/az"><span class="i">${ico('M4 6h16M4 12h10M4 18h6')}</span><span><b>Tutte le malattie, dalla A alla Z</b><small>Con i nomi usati nelle diverse specialità</small></span></button>
     <button class="lk" data-h="/info"><span class="i">${ico('M12 16v-4M12 8h.01M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0z')}</span><span><b>Come si usa</b><small>Ricerca, sezioni, pulsanti</small></span></button>
+    <button class="lk" data-h="/opere"><span class="i">${ico('M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5v14zM4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5')}</span><span><b>I libri e i preprint</b><small>La serie dell'ipotesi AHDI e i lavori su Zenodo</small></span></button>
     <p class="foot">AHDI Pro · Giuseppe Trovato</p>
   </main>`,dir);
   nav(null,null);
@@ -316,6 +317,26 @@ function ahdi(dir){
   nav({t:back==='/'?'Home':'Scheda',h:back},null);
 }
 
+/* LIBRI E PREPRINT */
+function opere(dir){
+  const O=X.opere;
+  const cover=([n,t,s,q,l,img])=>`<a class="cov" href="${amz(q,l)}" target="_blank" rel="noopener">${img?`<img src="${img}" alt="Copertina di ${esc(t)}" loading="lazy">`:`<span class="fake"><small>STUDI DI IMMUNOPATOLOGIA</small><b>${esc(t)}</b><i>${esc(s)}</i><em>GIUSEPPE TROVATO</em></span>`}<span class="vol">${l==='en'?'Volume 5':'Volume '+esc(n)}</span><span class="ct">${esc(t)}</span></a>`;
+  const amz=(q,l)=>(l==='en'?'https://www.amazon.com/s?k=':'https://www.amazon.it/s?k=')+encodeURIComponent(q)+'&i=stripbooks';
+  const el=screen(`<header class="top"><div class="wrap"><span class="pill">Studi di immunopatologia</span><h1 class="dname">I libri e i preprint</h1><p class="under">La serie dell'ipotesi AHDI, di Giuseppe Trovato: i volumi in vendita e i preprint in inglese, liberamente consultabili.</p></div></header>
+  <main class="wrap">
+    <div class="h2">I libri</div>
+    <div class="covers">${O.libri.filter(b=>b[4]==='it').map(b=>cover(b)).join('')}</div>
+    <p class="intro">In copertina rigida e in ebook. Ogni volume tratta argomenti che cominciano e finiscono al suo interno, e si può leggere da solo. Toccando una copertina si apre la ricerca su Amazon.</p>
+    <div class="h2">Nell'edizione inglese</div>
+    <div class="covers">${O.libri.filter(b=>b[4]==='en').map(b=>cover(b)).join('')}</div>
+    <div class="h2">I preprint su Zenodo</div>
+    <p class="intro" style="margin:-6px 0 10px">Ogni volume è preceduto da un preprint in inglese, depositato su Zenodo e consultabile gratuitamente, perché chiunque possa leggerlo, valutarlo e, se del caso, confutarlo.</p>
+    <div class="pps">${O.preprint.map(([n,t,d])=>`<a class="pp" href="https://doi.org/${d}" target="_blank" rel="noopener"><span class="pn">${esc(n)}</span><span><b>${esc(t)}</b><small>DOI ${esc(d)}</small></span>${chev}</a>`).join('')}</div>
+    <p class="foot">AHDI Pro · Giuseppe Trovato · ORCID 0000-0002-3045-990X</p>
+  </main>`,dir);
+  nav({t:'Home',h:'/'},null);
+}
+
 function info(dir){
   screen(`<header class="top"><div class="wrap"><span class="pill">Guida</span><h1 class="dname">Come si usa</h1><p class="under">Si cerca la malattia, si arriva al suo gruppo, si sceglie la sezione.</p></div></header>
   <main class="wrap s1">
@@ -336,6 +357,7 @@ function render(r){
   else if(m=r.match(/^\/g\/(\d)$/)) groupList(+m[1],dd);
   else if(r==='/az') az(dd);
   else if(r==='/info') info(dd);
+  else if(r==='/opere') opere(dd);
   else if(r==='/ahdi') ahdi(dd);
   else if(m=r.match(/^\/pick\/(\d+)$/)) pick(+m[1],dd);
   else if(m=r.match(/^\/m\/([^/]+)\/(\w+)$/)) section(m[1],m[2],dd);

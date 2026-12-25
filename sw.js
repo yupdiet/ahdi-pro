@@ -1,4 +1,4 @@
-const C='ahdi-pro-gh4';
+const C='ahdi-pro-gh5';
 const F=['./','index.html','app.js','data.js','testi.js','manifest.webmanifest','icon-96.png','icon-192.png','icon-512.png','icon-180.png','cover-1.jpg','cover-2.jpg','cover-3.jpg','cover-4.jpg','cover-5.jpg','cover-5en.jpg'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(F)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});

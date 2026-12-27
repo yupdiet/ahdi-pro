@@ -297,6 +297,14 @@ details.acc>.in{background:#fff;border:1.5px solid color-mix(in srgb,var(--sc) 3
 .cov .fake em{font-style:normal;font-size:.55rem;letter-spacing:.12em;margin-top:auto;color:#cfd6f0}
 .cov .vol{margin-top:10px;font-family:var(--serif);font-weight:700;font-size:1.15rem;color:var(--brand)}
 .cov .ct{font-size:.85rem;color:var(--muted);text-align:center;line-height:1.3}
+
+/* lingua */
+header .wrap{position:relative}
+.lng{position:absolute;right:18px;top:0;z-index:5;display:flex;border:1px solid rgba(255,255,255,.55);border-radius:30px;overflow:hidden;background:rgba(0,0,0,.18)}
+.lng button{border:0;background:none;color:#fff;font-weight:700;font-size:.9rem;min-width:44px;height:40px;padding:0 10px}
+.lng button[aria-pressed="true"]{background:#fff;color:var(--brand)}
+header .lng+.pill,header .lng+.brand{max-width:calc(100% - 108px)}
+header .lng+.pill{min-height:40px}
 </style>
 </head>
 <body>
@@ -308,6 +316,7 @@ details.acc>.in{background:#fff;border:1.5px solid color-mix(in srgb,var(--sc) 3
 </div></nav>
 <script src="data.js"></script>
 <script src="testi.js"></script>
+<script src="en.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

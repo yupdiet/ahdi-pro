@@ -12,8 +12,8 @@ ahdi: {
     ["RIL","Rilascio","Materiale che esce dall'interno di una cellula o di una matrice.","Un ladro rovescia i cassetti sul pavimento. La padrona di casa, al suo ritorno, riconosce gli oggetti come suoi, uno per uno: non sono cambiati, è che qualcuno ha aperto i cassetti."],
     ["CLE","Difettosa clearance","Materiale rilasciato che non viene portato via.","La spazzatura del condominio è conferita in regola nell'area del cortile, ma il servizio di raccolta non passa più. Il portiere la vede ogni mattina, ma portarla via non è compito suo."],
     ["LOC","Localizzazione anomala","Una struttura che si trova in un compartimento che non è il suo.","Sul tagliere di una cucina il coltello è un utensile; nella tasca di qualcuno, per strada, è un'arma. Il coltello è lo stesso: è cambiato il posto."],
-    ["MOD","Modificazione molecolare","Un cambiamento chimico che altera la forma con cui una proteina viene riconosciuta, come la trasformazione dell'arginina in citrullina.","Un condomino passa davanti al portiere con un volto che non ha mai avuto. Il portiere lo ferma, ed è giusto che lo fermi: quel volto è davvero diverso da quelli che conosce."],
-    ["PRC","Processamento anomalo","Una proteina tagliata in punti diversi dal consueto, con frammenti che il repertorio non ha mai incontrato.","Di una lettera piegata e sigillata si conosce soltanto l'esterno. Rotto il sigillo, compare un testo che nessuno aveva mai letto, e che pure era sempre stato lì dentro."],
+    ["MOD","Modificazione molecolare","Un cambiamento chimico che altera la forma con cui una proteina viene riconosciuta, come la trasformazione dell'arginina in citrullina.","Un condomino passa davanti al portiere col volto mascherato. Il portiere lo ferma, ed è giusto che lo fermi: ciò che vede non corrisponde a nessuno dei volti che ha imparato a conoscere."],
+    ["PRC","Processamento anomalo","Una proteina tagliata in punti diversi dal consueto, con frammenti che il repertorio non ha mai incontrato.","La redazione taglia ogni giorno il giornale con le stesse forbici, lungo le pieghe del foglio. Un giorno il giornale arriva bagnato: il contenuto è identico, ma le pieghe si spostano e compaiono ritagli che nessuno aveva mai letto."],
     ["MHC","Presentazione anomala","Le molecole che presentano l'antigene compaiono in cellule o in condizioni in cui normalmente non ci sono.","La cucina è il tessuto, la pietanza il frammento di proteina, il cameriere la cellula che presenta, il piatto la molecola HLA. La forma del piatto decide come la pietanza viene presentata, non se in cucina ci sia del cibo."],
     ["PER","Persistenza","L'esposizione che non finisce. È la modalità che trasforma un episodio in una malattia cronica.","L'allarme antincendio suona di continuo. Si può discutere se sia troppo sensibile, e lo si può staccare; ma prima conviene controllare se qualcuno stia continuando ad appiccare il fuoco."]
   ],
@@ -56,7 +56,8 @@ opere: {
   ["3","Maps and Clocks in the Ageing Artery, Skin and Brain","10.5281/zenodo.23298999"],
   ["4","Upstream of the immune response: beta-hydroxybutyrate in preclinical rheumatoid arthritis","10.5281/zenodo.23482563"],
   ["5","No Recognition Error: A Matrix of Forty-Nine Immune-Mediated Diseases","10.5281/zenodo.23822867"],
-  ["6","When Immune-Mediated Disease Can Resolve: Stratification by Antigen Source and an Umbrella Protocol with Subtraction as a Diagnostic Endpoint","10.5281/zenodo.24426540"]
+  ["6","When Immune-Mediated Disease Can Resolve: Stratification by Antigen Source and an Umbrella Protocol with Subtraction as a Diagnostic Endpoint","10.5281/zenodo.24426540"],
+  ["7","Persistence Without the Persistent: A carbon–phosphorus bond as a candidate residual antigenic disturbance after parasitic infection","10.5281/zenodo.24900770"]
  ]
 },
 dieta: {

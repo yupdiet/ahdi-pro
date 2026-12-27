@@ -320,13 +320,12 @@ function ahdi(dir){
 /* LIBRI E PREPRINT */
 function opere(dir){
   const O=X.opere;
-  const cover=([n,t,s,q,l,img])=>`<a class="cov" href="${amz(q,l)}" target="_blank" rel="noopener">${img?`<img src="${img}" alt="Copertina di ${esc(t)}" loading="lazy">`:`<span class="fake"><small>STUDI DI IMMUNOPATOLOGIA</small><b>${esc(t)}</b><i>${esc(s)}</i><em>GIUSEPPE TROVATO</em></span>`}<span class="vol">${l==='en'?'Volume 5':'Volume '+esc(n)}</span><span class="ct">${esc(t)}</span></a>`;
-  const amz=(q,l)=>(l==='en'?'https://www.amazon.com/s?k=':'https://www.amazon.it/s?k=')+encodeURIComponent(q)+'&i=stripbooks';
-  const el=screen(`<header class="top"><div class="wrap"><span class="pill">Studi di immunopatologia</span><h1 class="dname">I libri e i preprint</h1><p class="under">La serie dell'ipotesi AHDI, di Giuseppe Trovato: i volumi in vendita e i preprint in inglese, liberamente consultabili.</p></div></header>
+  const cover=([n,t,s,q,l,img])=>`<div class="cov">${img?`<img src="${img}" alt="Copertina di ${esc(t)}" loading="lazy">`:`<span class="fake"><small>STUDI DI IMMUNOPATOLOGIA</small><b>${esc(t)}</b><i>${esc(s)}</i><em>GIUSEPPE TROVATO</em></span>`}<span class="vol">${l==='en'?'Volume 5':'Volume '+esc(n)}</span><span class="ct">${esc(t)}</span></div>`;
+  const el=screen(`<header class="top"><div class="wrap"><span class="pill">Studi di immunopatologia</span><h1 class="dname">I libri e i preprint</h1><p class="under">La serie dell'ipotesi AHDI, di Giuseppe Trovato: i volumi pubblicati e i preprint in inglese, liberamente consultabili.</p></div></header>
   <main class="wrap">
     <div class="h2">I libri</div>
     <div class="covers">${O.libri.filter(b=>b[4]==='it').map(b=>cover(b)).join('')}</div>
-    <p class="intro">In copertina rigida e in ebook. Ogni volume tratta argomenti che cominciano e finiscono al suo interno, e si può leggere da solo. Toccando una copertina si apre la ricerca su Amazon.</p>
+    <p class="intro">In copertina rigida e in ebook. Ogni volume tratta argomenti che cominciano e finiscono al suo interno, e si può leggere da solo.</p>
     <div class="h2">Nell'edizione inglese</div>
     <div class="covers">${O.libri.filter(b=>b[4]==='en').map(b=>cover(b)).join('')}</div>
     <div class="h2">I preprint su Zenodo</div>
